@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pusulabet-guncel.vercel.app/sitemap.xml
